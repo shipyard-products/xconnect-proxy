@@ -337,3 +337,10 @@ gofmt -w . && go vet ./... && go build ./...
 ## Special Thanks
 
 - <https://github.com/wi1dcard/v2ray-exporter>
+
+## License
+
+`MIT AND LicenseRef-MITNC-1.0`
+
+- Primary license: [MIT](LICENSE)
+- Supplemental addendum: [LICENSE-MITNC-1.0](LICENSE-MITNC-1.0) (NO CLAUDE License / `MITNC-1.0`, referencing <https://github.com/the-shop/mitnc>; applies to Shipyard Products original works and modifications only while preserving upstream/third-party notices).
